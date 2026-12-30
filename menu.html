@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | default: "Menu Illico Apéro" }}</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      padding: 20px 16px 40px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: linear-gradient(135deg, #fff0f6 0%, #f3e8ff 50%, #e0fbfc 100%);
+      color: #2d1b4e;
+      min-height: 100vh;
+      line-height: 1.5;
+    }
+    .menu-container {
+      max-width: 520px;
+      margin: 0 auto;
+      background: rgba(255, 255, 255, 0.94);
+      border: 2px solid #c77dff;
+      border-radius: 24px;
+      padding: 28px 22px;
+      box-shadow: 0 10px 28px rgba(45, 27, 78, 0.12);
+      text-align: center;
+    }
+    .badge {
+      display: inline-block;
+      background: #f3e8ff;
+      color: #7b2cbf;
+      font-size: 0.85rem;
+      font-weight: 700;
+      padding: 5px 14px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+      letter-spacing: 0.5px;
+    }
+    h1 {
+      font-size: 1.9rem;
+      line-height: 1.2;
+      margin: 4px 0 24px;
+      color: #2d1b4e;
+    }
+    h3 {
+      font-size: 1.3rem;
+      color: #d6336c;
+      background: #fff0f5;
+      padding: 10px 14px;
+      border-radius: 14px;
+      margin: 24px 0 14px;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    li {
+      background: #ffffff;
+      border: 1.5px solid #f3d9fa;
+      border-radius: 14px;
+      padding: 14px 16px;
+      margin-bottom: 10px;
+      font-size: 1.15rem;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
+    }
+    .footer-note {
+      margin-top: 28px;
+      padding-top: 18px;
+      border-top: 2px dashed #e5dbff;
+      font-size: 1.15rem;
+    }
+  </style>
+</head>
+<body>
+  <main class="menu-container">
+    <div class="badge">✨ Nouvel An 2027 ✨</div>
+    {{ content }}
+  </main>
+</body>
+</html>

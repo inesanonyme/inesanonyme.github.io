@@ -1,3 +1,9 @@
+---
+layout: page
+title: Illico Apéro Nouvel An 2027
+---
+
+
 # 🍭 MENU ILLICO APÉRO 🍭
 
 ### 🧀 Les petites gourmandises salées

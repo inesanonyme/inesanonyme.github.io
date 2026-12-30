@@ -1,61 +1,27 @@
-# Bonjour ! 
 
-Bienvenue dans le monde d´Inès.
+# 🎉 Bienvenue ! 🎉
 
-## MENU AICA
+## 🌈 Bienvenue dans le monde d'Inés ! 🌈
 
-crêpe
+✨ Prépare-toi à découvrir un menu plein de surprises et de gourmandises ! ✨
 
--sucre
- 
--nutella[noir ,blanc , au lait]
- 
--beurre de cacahuette
+---
 
--sirop d´herable
+# 🍭 MENU ILLICO APÉRO 🍭
 
--confiture[abico,figue]
+### 🧀 Les petites gourmandises salées
 
--banane , chocolat
+- 🥓 **Brochettes Chorizo & Mozzarella**
+- 🥞 **Blinis pochés**
+- 🌲 **Sapin surprise**
 
- -miel
+### 🍫 Le coin des douceurs
 
-  -beurre
+- 🍪 **Chocolat Kinder & Oreo**
+- 🍫 **Chocolat Crispy Buenísimo**
 
- -citron
+---
 
+💖 **Régale-toi, amuse-toi et profite de la fête !** 💖
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-hilico apero
-
-
--muffin au parmesan et au chorizo
-
--feuilletes au somon
-
--cocktail au lipton
+🎈 Bon appétit ! 🎈
